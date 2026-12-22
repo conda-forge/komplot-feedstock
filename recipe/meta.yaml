@@ -1,5 +1,5 @@
 {% set name = "komplot" %}
-{% set version = "0.0.4" %}
+{% set version = "0.0.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/komplot-{{ version }}.tar.gz
-  sha256: d2913f0cb16ca34a72c63dd7be6e1b4e1a3108c9c25298aa6e5a9835d3362f7a
+  sha256: acb731ddeda4b67460faa03362bea4673b17a69057debdbe299e0f4daee7e416
 
 build:
   noarch: python
